@@ -1,0 +1,18 @@
+Ảnh tải cục bộ ngày 2026-11-27 để trang hoạt động ngoại tuyến.
+Kiểm tra giấy phép/quyền sử dụng với nhà cung cấp trước khi dùng cho website thương mại.
+
+01 ESP32 DevKit: https://www.adafruit.com/product/3405
+02 Bo mạch Metro 328 tương thích Arduino IDE: https://www.adafruit.com/product/50
+03 Raspberry Pi Pico H: https://www.adafruit.com/product/5525
+04 Cảm biến DHT22: https://www.adafruit.com/product/385
+05 Cảm biến siêu âm HC-SR04: https://www.electronicscomp.com/image/cache/catalog/ultrasonic-sensor-hc-sr04-india-800x800.jpg
+06 Màn hình OLED 0.96 inch: https://www.adafruit.com/product/326
+07 LCD 16x2: https://www.adafruit.com/product/181
+08 Relay FeatherWing: https://www.adafruit.com/product/3191
+09 Micro servo: https://www.adafruit.com/product/169
+10 Động cơ bước giảm tốc 5V: https://www.adafruit.com/product/858
+11 LED RGB 5mm: https://www.adafruit.com/product/302
+12 Điện trở 220 ohm: https://www.adafruit.com/product/2780
+13 Breadboard 830 điểm: https://www.adafruit.com/product/239
+14 Bộ nguồn breadboard: https://www.adafruit.com/product/184
+15 Quạt tản nhiệt 5V: https://www.adafruit.com/product/4468
